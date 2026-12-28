@@ -2,10 +2,10 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
+- Name: Osama Malik
 - City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Looking for: Junior Technical Consultant, Ai Engineer or backend developer jobs
+- Skills: Python, SQL, Git, basic FastAPI, Langchain
+- Projects: A POS Desktop Application with Sqlite and GRC Agent built with FastAPI
+- Experience: 1 year as Ai Engineer and Technical Consultant
 - Languages: Urdu, English
